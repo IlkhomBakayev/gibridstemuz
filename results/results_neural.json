@@ -1,0 +1,198 @@
+{
+ "UD-UT test": {
+  "GibridStemUz": {
+   "all": 90.0,
+   "n_all": 4974,
+   "changed": 85.0,
+   "n_changed": 2602,
+   "alt": 77.8,
+   "n_alt": 63,
+   "verb": 77.0,
+   "n_verb": 1066,
+   "oov": 69.7,
+   "n_oov": 389
+  },
+  "Stanza (gold UPOS)": {
+   "all": 84.0,
+   "changed": 74.2,
+   "alt": 43.4,
+   "verb": 78.8,
+   "oov": 73.3,
+   "all_sd": 0.1,
+   "alt_sd": 7.6,
+   "oov_sd": 0.6,
+   "seeds": 3,
+   "mcnemar_vs_gsu": [
+    [
+     126.9,
+     1.9065921890724383e-29
+    ],
+    [
+     119.5,
+     8.003549925497939e-28
+    ],
+    [
+     112.3,
+     3.01413639434308e-26
+    ]
+   ]
+  },
+  "Stanza (no POS)": {
+   "all": 81.3,
+   "changed": 72.2,
+   "alt": 37.6,
+   "verb": 78.7,
+   "oov": 70.5,
+   "all_sd": 1.3,
+   "alt_sd": 4.0,
+   "oov_sd": 1.4,
+   "seeds": 3,
+   "mcnemar_vs_gsu": [
+    [
+     155.7,
+     1.0078867342460136e-35
+    ],
+    [
+     275.7,
+     6.658368416157047e-62
+    ],
+    [
+     205.3,
+     1.489350010353972e-46
+    ]
+   ]
+  },
+  "Char Transformer (gold UPOS)": {
+   "all": 58.4,
+   "changed": 59.2,
+   "alt": 20.6,
+   "verb": 73.6,
+   "oov": 14.7,
+   "all_sd": 0.0,
+   "alt_sd": 0.0,
+   "oov_sd": 0.0,
+   "seeds": 1,
+   "mcnemar_vs_gsu": [
+    [
+     1287.4,
+     6.272947422399362e-282
+    ]
+   ]
+  },
+  "Char Transformer (no POS)": {
+   "all": 60.5,
+   "changed": 60.0,
+   "alt": 34.9,
+   "verb": 74.3,
+   "oov": 18.5,
+   "all_sd": 0.0,
+   "alt_sd": 0.0,
+   "oov_sd": 0.0,
+   "seeds": 1,
+   "mcnemar_vs_gsu": [
+    [
+     1198.1,
+     1.5470702311190188e-262
+    ]
+   ]
+  }
+ },
+ "UzUDT test": {
+  "GibridStemUz": {
+   "all": 88.3,
+   "n_all": 1694,
+   "changed": 83.9,
+   "n_changed": 929,
+   "alt": 33.3,
+   "n_alt": 15,
+   "verb": 80.1,
+   "n_verb": 453,
+   "oov": 46.0,
+   "n_oov": 124
+  },
+  "Stanza (gold UPOS)": {
+   "all": 87.0,
+   "changed": 84.1,
+   "alt": 22.2,
+   "verb": 84.3,
+   "oov": 53.5,
+   "all_sd": 0.6,
+   "alt_sd": 3.1,
+   "oov_sd": 2.7,
+   "seeds": 3,
+   "mcnemar_vs_gsu": [
+    [
+     4.8,
+     0.02885378879334772
+    ],
+    [
+     1.6,
+     0.21224679413671385
+    ],
+    [
+     0.4,
+     0.5326028129364742
+    ]
+   ]
+  },
+  "Stanza (no POS)": {
+   "all": 85.3,
+   "changed": 82.1,
+   "alt": 24.4,
+   "verb": 84.0,
+   "oov": 51.6,
+   "all_sd": 0.4,
+   "alt_sd": 3.1,
+   "oov_sd": 2.4,
+   "seeds": 3,
+   "mcnemar_vs_gsu": [
+    [
+     6.6,
+     0.010287847333836399
+    ],
+    [
+     14.1,
+     0.00017563387008096557
+    ],
+    [
+     9.8,
+     0.0017833413680391663
+    ]
+   ]
+  },
+  "Char Transformer (gold UPOS)": {
+   "all": 69.8,
+   "changed": 72.7,
+   "alt": 0.0,
+   "verb": 82.3,
+   "oov": 16.9,
+   "all_sd": 0.0,
+   "alt_sd": 0.0,
+   "oov_sd": 0.0,
+   "seeds": 1,
+   "mcnemar_vs_gsu": [
+    [
+     196.7,
+     1.1217990882984483e-44
+    ]
+   ]
+  },
+  "Char Transformer (no POS)": {
+   "all": 73.7,
+   "changed": 73.7,
+   "alt": 6.7,
+   "verb": 81.9,
+   "oov": 25.0,
+   "all_sd": 0.0,
+   "alt_sd": 0.0,
+   "oov_sd": 0.0,
+   "seeds": 1,
+   "mcnemar_vs_gsu": [
+    [
+     137.7,
+     8.596448259316481e-32
+    ]
+   ]
+  }
+ }
+}
