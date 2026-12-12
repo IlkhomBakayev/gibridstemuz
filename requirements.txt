@@ -5,3 +5,6 @@ scipy
 scikit-learn
 UzMorphAnalyser==0.0.22
 UzbekStemmer==0.2.6
+# Neural baselines only (scripts/neural/):
+# torch
+# stanza==1.15.1

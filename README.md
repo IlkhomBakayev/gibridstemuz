@@ -32,10 +32,14 @@ Main components (see the paper for details):
 | UzbekStemmer 0.2.6 | 57.1 | 0.0 | 58.5 |
 | UzMorphAnalyser 0.0.22 + gold POS | 85.6 | 9.5 | 81.9 |
 | Edit-script classifier (Morfette/UDPipe-style) | 81.9 | 11.1 | 82.5 |
+| Stanza neural lemmatizer, trained on UzUDT-train (mean of 3 runs) | 81.3 | 37.6 | 85.3 |
+| Stanza neural lemmatizer + gold POS (mean of 3 runs) | 84.0 | 43.4 | 87.0 |
+| Character-level Transformer, trained from scratch | 60.5 | 34.9 | 73.7 |
 | **GibridStemUz** | **90.0** [89.2–90.9] | **77.8** | **88.3** [86.8–89.7] |
 
-95 % bootstrap confidence intervals over sentences; McNemar *p* < 10⁻⁸ against the two strongest baselines
-on both treebanks. All numbers are in `results/*.json`, and the output of every system for every test token is
+95 % bootstrap confidence intervals over sentences. McNemar *p* < 10⁻⁸ against UzMorphAnalyser and the edit-script classifier on both
+treebanks; against Stanza *p* < 10⁻²⁵ on UD Uzbek-UT, while on UzUDT (Stanza's in-domain test set) the difference is significant
+against Stanza without POS and in one of three runs against Stanza with gold POS. All numbers are in `results/*.json`, and the output of every system for every test token is
 in `outputs/`.
 
 ## Installation and use
@@ -76,7 +80,7 @@ gsu/            analyser: lexicon.py, analyzer.py, train.py, data.py, api.py, __
 models/         weights_uzudt.json – sentence-level weights trained on UzUDT-train (scripts/train_weights.py)
 lexicon/        morphodb_lexicon.json (MorphoDb fields used by the system), lexicon_D.tsv (lexicon D, 82,015 entries)
 pav/            pav_stats.json (PAV statistics), job_code.js (script that computed them)
-scripts/        evaluation scripts for all tables of the paper
+scripts/        evaluation scripts for all tables of the paper; scripts/neural/ trains and evaluates the neural baselines
 results/        all reported numbers (JSON)
 outputs/        per-token outputs of every system on every test set (TSV)
 figures/        figures of the paper and the script that draws them
@@ -89,7 +93,7 @@ The public evaluation datasets are not redistributed. Put them under `data/` (or
 ```
 data/UD_Uzbek-UT/uz_ut-ud-test.conllu                      https://github.com/UniversalDependencies/UD_Uzbek-UT
 data/UD_Uzbek-UzUDT/uz_uzudt-ud-{train,test}.conllu         https://github.com/UniversalDependencies/UD_Uzbek-UzUDT
-data/UzMorphSeg_5895/{dev,test}.csv                         UzMorphSeg-5895 (available from the author)
+data/UzMorphSeg_5895/{dev,test}.csv                         UzMorphSeg-5895, https://doi.org/10.5281/zenodo.25116550
 data/uzderichains/chains.jsonl                              UzDeriChains v1.0, https://doi.org/10.5281/zenodo.24625137
 data/uzbek-sentiment-analysis/Datasets/                     Kuriyozov et al. (2022) sentiment data
 ```
@@ -104,12 +108,18 @@ python scripts/run_eval.py && python scripts/run_extra.py && python scripts/run_
   && python scripts/run_pav_decisions.py && python scripts/run_sentiment.py && python scripts/dump_outputs.py
 ```
 
+Neural baselines (Stanza lemmatizer and a character-level Transformer; needs `pip install torch stanza`):
+
+```bash
+bash scripts/neural/run_neural.sh        # writes outputs/neural/ and results/results_neural.json
+```
+
 ## Licences
 
 - Code (`gsu/`, `scripts/`, `pav/job_code.js`, `figures/*.py`): MIT, see `LICENSE`.
 - Lexicon, PAV statistics, results, figures and the UzMorphSeg / UzDeriChains outputs: CC BY 4.0
   (lexicon derived from MorphoDb, © Bakaev 2021), see `LICENSE-DATA`.
-- `outputs/ud_uzbek_ut_test.tsv`, `outputs/uzudt_test.tsv` and `models/weights_uzudt.json` contain or are derived
+- `outputs/ud_uzbek_ut_test.tsv`, `outputs/uzudt_test.tsv`, `outputs/neural/` and `models/weights_uzudt.json` contain or are derived
   from the UD Uzbek-UT and UzUDT treebanks and are distributed under CC BY-SA 4.0, as the treebanks are.
 
 ## Citation
