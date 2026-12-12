@@ -1,0 +1,55 @@
+{
+ "None": {
+  "macroF1": 87.69,
+  "sd": 1.43,
+  "vocab": 7443
+ },
+ "UzbekStemmer": {
+  "macroF1": 87.15,
+  "sd": 1.55,
+  "vocab": 4309,
+  "delta_vs_None": -0.53,
+  "p_corrected": 0.201
+ },
+ "Bakaev-2021": {
+  "macroF1": 87.47,
+  "sd": 1.31,
+  "vocab": 3270,
+  "delta_vs_None": -0.21,
+  "p_corrected": 0.583
+ },
+ "UzMorphAnalyser lemma": {
+  "macroF1": 87.19,
+  "sd": 1.51,
+  "vocab": 4455,
+  "delta_vs_None": -0.49,
+  "p_corrected": 0.225
+ },
+ "GibridStemUz stem": {
+  "macroF1": 87.67,
+  "sd": 1.41,
+  "vocab": 4765,
+  "delta_vs_None": -0.02,
+  "p_corrected": 0.954
+ },
+ "GibridStemUz lemma": {
+  "macroF1": 87.7,
+  "sd": 1.37,
+  "vocab": 4790,
+  "delta_vs_None": 0.01,
+  "p_corrected": 0.968
+ },
+ "GibridStemUz stem+lemma": {
+  "macroF1": 88.0,
+  "sd": 1.44,
+  "vocab": 4765,
+  "delta_vs_None": 0.31,
+  "p_corrected": 0.341
+ },
+ "_meta": {
+  "n_pos": 3042,
+  "n_neg": 1634,
+  "cv": "5x10-fold stratified",
+  "model": "TF-IDF 1-2gram + LogReg(C=4, balanced)"
+ }
+}

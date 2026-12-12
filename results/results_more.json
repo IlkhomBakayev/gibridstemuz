@@ -1,0 +1,267 @@
+{
+ "edit_script_meta": {
+  "train_tokens": 4297,
+  "classes": 68
+ },
+ "edit_script": {
+  "UD-UT test": {
+   "all": 81.9,
+   "n_all": 4974,
+   "changed": 71.8,
+   "n_changed": 2602,
+   "alt": 11.1,
+   "n_alt": 63,
+   "verb": 68.1,
+   "n_verb": 1066,
+   "oov": 82.3,
+   "n_oov": 389
+  },
+  "UzUDT test": {
+   "all": 82.5,
+   "n_all": 1694,
+   "changed": 75.9,
+   "n_changed": 929,
+   "alt": 13.3,
+   "n_alt": 15,
+   "verb": 73.5,
+   "n_verb": 453,
+   "oov": 55.6,
+   "n_oov": 124
+  }
+ },
+ "mcnemar_full_vs_edit": {
+  "UD-UT test": {
+   "chi2": 182.9,
+   "p": 1.1010736795845714e-41,
+   "only_full": 654,
+   "only_edit": 247
+  },
+  "UzUDT test": {
+   "chi2": 33.3,
+   "p": 8.017928181501909e-09,
+   "only_full": 187,
+   "only_edit": 90
+  }
+ },
+ "edit_script_oov_pooled": {
+  "acc": 75.8,
+  "n": 513
+ },
+ "edit_script_uzmorphseg": 83.8,
+ "error_analysis": {
+  "n_tokens": 6668,
+  "n_errors": 694,
+  "cats": {
+   "verb: voice/derivation depth (UD convention)": 282,
+   "gold lemma not in lexicon": 185,
+   "over-stemming": 114,
+   "under-stemming": 98,
+   "irregular / suppletive or alternation": 11,
+   "proper noun": 3,
+   "wrong analysis selected (homonymy)": 1
+  },
+  "examples": {
+   "gold lemma not in lexicon": [
+    "Sadir→sa (gold Sadir)",
+    "koʻrsatdi→ko‘rsa (gold koʻrsat)",
+    "Xersonni→xersonni (gold Xerson)",
+    "Rajab→rajab (gold Raja)",
+    "koronavirusga→koronavirusga (gold koronavirus)",
+    "Hongkongda→hongkongda (gold Hongkong)"
+   ],
+   "over-stemming": [
+    "yigʻilishida→yig‘ (gold yigʻilish)",
+    "navlaridan→na (gold nav)",
+    "kamida→kam (gold kamida)",
+    "ichidagi→ichida (gold ichidagi)",
+    "toʻgʻrisidagi→to‘g‘ri (gold toʻgʻrisida)",
+    "oʻrtasidagi→o‘rta (gold oʻrtasida)"
+   ],
+   "verb: voice/derivation depth (UD convention)": [
+    "kelishildi→kel (gold kelish)",
+    "moslashtirdi→mosla (gold moslash)",
+    "yetkazgani→ye (gold yet)",
+    "qoldirmaslikni→qoldirmaslikni (gold qoldir)",
+    "yaqinlashayotgan→yaqinla (gold yaqinlash)",
+    "rivojlantirish→rivojlantirish (gold rivojlan)"
+   ],
+   "under-stemming": [
+    "milliardlab→milliardlab (gold milliard)",
+    "ularda→ular (gold u)",
+    "Ular→ular (gold u)",
+    "Ulardan→ular (gold u)",
+    "yuqoriligicha→yuqoriligicha (gold yuqori)",
+    "simsiz→simsiz (gold sim)"
+   ],
+   "proper noun": [
+    "Imom→imo (gold Imom)",
+    "Kimsan→kim (gold Kimsan)",
+    "Karim→kar (gold Karim)"
+   ],
+   "irregular / suppletive or alternation": [
+    "ahli→ahil (gold aholi)",
+    "bogʻlovchi→bog‘lovchi (gold bogʻla)",
+    "tejovchi→tejov (gold teja)",
+    "ogʻzini→og‘z (gold ogʻiz)",
+    "quchogʻigʻa→quchog‘ig‘a (gold quchoq)",
+    "yaxshilib→yaxshilib (gold yaxshilab)"
+   ],
+   "wrong analysis selected (homonymy)": [
+    "ochigʻi→ochiq (gold ochigʻi)"
+   ]
+  }
+ },
+ "examples": {
+  "shahrida": {
+   "stem": "shahar",
+   "surface": "shahr",
+   "pos": "NOUN",
+   "lemma": "shahar",
+   "ud": "shahar",
+   "valid": "D",
+   "uzbekstemmer": "shahr",
+   "uzm": "shahar",
+   "dbstem": "shah"
+  },
+  "vazirligi": {
+   "stem": "vazirlik",
+   "surface": "vazirlig",
+   "pos": "NOUN",
+   "lemma": "vazirlik",
+   "ud": "vazirlik",
+   "valid": "D",
+   "uzbekstemmer": "vazir",
+   "uzm": "vazirlig",
+   "dbstem": "vazir"
+  },
+  "tarmog‘ini": {
+   "stem": "tarmoq",
+   "surface": "tarmog‘",
+   "pos": "NOUN",
+   "lemma": "tarmoq",
+   "ud": "tarmoq",
+   "valid": "D",
+   "uzbekstemmer": "tarmog‘",
+   "uzm": "tarmog‘",
+   "dbstem": "tar"
+  },
+  "o‘g‘li": {
+   "stem": "o‘g‘il",
+   "surface": "o‘g‘l",
+   "pos": "ADJ",
+   "lemma": "o‘g‘il",
+   "ud": "o‘g‘il",
+   "valid": "D",
+   "uzbekstemmer": "o‘g‘",
+   "uzm": "o‘g‘il",
+   "dbstem": "o‘"
+  },
+  "o‘qiyapti": {
+   "stem": "o‘qi",
+   "surface": "o‘qi",
+   "pos": "VERB",
+   "lemma": "o‘qimoq",
+   "ud": "o‘qi",
+   "valid": "D",
+   "uzbekstemmer": "o‘qi",
+   "uzm": "o‘qi",
+   "dbstem": "o‘q"
+  },
+  "olmalarni": {
+   "stem": "olma",
+   "surface": "olma",
+   "pos": "NOUN",
+   "lemma": "olma",
+   "ud": "olma",
+   "valid": "D",
+   "uzbekstemmer": "ol",
+   "uzm": "olma",
+   "dbstem": "olma"
+  },
+  "baxt-saodatlarim": {
+   "stem": "baxt-saodat",
+   "surface": "baxt-saodat",
+   "pos": "X",
+   "lemma": "baxt-saodat",
+   "ud": "baxt-saodat",
+   "valid": "D",
+   "uzbekstemmer": "xt-saodat",
+   "uzm": "baxt-saodat",
+   "dbstem": "baxt-saodat"
+  },
+  "ota-onalarimiz": {
+   "stem": "ota-ona",
+   "surface": "ota-ona",
+   "pos": "X",
+   "lemma": "ota-ona",
+   "ud": "ota-ona",
+   "valid": "D",
+   "uzbekstemmer": "ota-",
+   "uzm": "ota-ona",
+   "dbstem": "ota-ona"
+  },
+  "katta-kattalar": {
+   "stem": "katta-katta",
+   "surface": "katta-katta",
+   "pos": "ADJ",
+   "lemma": "katta-katta",
+   "ud": "katta-katta",
+   "valid": "D",
+   "uzbekstemmer": "katta-kat",
+   "uzm": "katta-katta",
+   "dbstem": "katta-katta"
+  },
+  "algoritmimizdagi": {
+   "stem": "algoritm",
+   "surface": "algoritm",
+   "pos": "X",
+   "lemma": "algoritm",
+   "ud": "algoritm",
+   "valid": "D",
+   "uzbekstemmer": "algoritm",
+   "uzm": "algoritm",
+   "dbstem": "algoritm"
+  }
+ },
+ "history_coverage": {
+  "tokens": 6668,
+  "with_history": 600,
+  "pct": 9.0,
+  "types": 363,
+  "chains": 7819
+ },
+ "history_example": {
+  "id": "deriv_04391",
+  "surface": "oʻqituvchi",
+  "split": "train",
+  "orig_segmentation": "oʻqi+t+uv+chi",
+  "root": "oʻqi",
+  "root_pos": "fe'l",
+  "family_id": "oʻqi_fe'l",
+  "depth": 2,
+  "chain": [
+   {
+    "affix": "t",
+    "output": "oʻqit",
+    "output_pos": "fe'l",
+    "status": "rule_voice"
+   },
+   {
+    "affix": "uvchi",
+    "output": "oʻqituvchi",
+    "output_pos": "ot",
+    "status": "final"
+   }
+  ],
+  "n_inferred": 0,
+  "n_rule": 1,
+  "parent_ambiguous": false,
+  "linked": false,
+  "family_split": "test"
+ },
+ "cache": {
+  "tokens": 5930,
+  "types": 3385,
+  "hit_rate": 42.9
+ }
+}

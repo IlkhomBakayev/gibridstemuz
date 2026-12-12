@@ -1,0 +1,789 @@
+{
+ "datasets": {
+  "UD-UT test": {
+   "Identity": {
+    "all": 47.7,
+    "n_all": 4974,
+    "changed": 0.0,
+    "n_changed": 2602,
+    "alt": 0.0,
+    "n_alt": 63,
+    "verb": 6.0,
+    "n_verb": 1066,
+    "oov": 68.9,
+    "n_oov": 389
+   },
+   "UzbekStemmer": {
+    "all": 57.1,
+    "n_all": 4974,
+    "changed": 51.8,
+    "n_changed": 2602,
+    "alt": 0.0,
+    "n_alt": 63,
+    "verb": 48.3,
+    "n_verb": 1066,
+    "oov": 55.8,
+    "n_oov": 389
+   },
+   "UzMorphAnalyser stem": {
+    "all": 82.9,
+    "n_all": 4974,
+    "changed": 82.4,
+    "n_changed": 2602,
+    "alt": 0.0,
+    "n_alt": 63,
+    "verb": 77.2,
+    "n_verb": 1066,
+    "oov": 71.0,
+    "n_oov": 389
+   },
+   "UzMorphAnalyser lemma": {
+    "all": 83.0,
+    "n_all": 4974,
+    "changed": 82.6,
+    "n_changed": 2602,
+    "alt": 9.5,
+    "n_alt": 63,
+    "verb": 77.2,
+    "n_verb": 1066,
+    "oov": 71.0,
+    "n_oov": 389
+   },
+   "UzMorphAnalyser lemma+goldPOS": {
+    "all": 85.6,
+    "n_all": 4974,
+    "changed": 78.7,
+    "n_changed": 2602,
+    "alt": 9.5,
+    "n_alt": 63,
+    "verb": 77.8,
+    "n_verb": 1066,
+    "oov": 79.9,
+    "n_oov": 389
+   },
+   "Bakaev-2021 (dbstemshow)": {
+    "all": 48.9,
+    "n_all": 4974,
+    "changed": 59.8,
+    "n_changed": 2602,
+    "alt": 0.0,
+    "n_alt": 63,
+    "verb": 29.3,
+    "n_verb": 1066,
+    "oov": 23.9,
+    "n_oov": 389
+   },
+   "GibridStemUz-S": {
+    "all": 83.0,
+    "n_all": 4974,
+    "changed": 75.3,
+    "n_changed": 2602,
+    "alt": 0.0,
+    "n_alt": 63,
+    "verb": 73.0,
+    "n_verb": 1066,
+    "oov": 20.1,
+    "n_oov": 389
+   },
+   "GibridStemUz": {
+    "all": 90.0,
+    "n_all": 4974,
+    "changed": 85.0,
+    "n_changed": 2602,
+    "alt": 77.8,
+    "n_alt": 63,
+    "verb": 77.0,
+    "n_verb": 1066,
+    "oov": 69.7,
+    "n_oov": 389,
+    "ci95": [
+     89.2,
+     90.9
+    ]
+   },
+   "- restoration": {
+    "all": 88.5,
+    "n_all": 4974,
+    "changed": 82.0,
+    "n_changed": 2602,
+    "alt": 0.0,
+    "n_alt": 63,
+    "verb": 77.6,
+    "n_verb": 1066,
+    "oov": 69.7,
+    "n_oov": 389
+   },
+   "- morphotactics": {
+    "all": 89.0,
+    "n_all": 4974,
+    "changed": 84.5,
+    "n_changed": 2602,
+    "alt": 76.2,
+    "n_alt": 63,
+    "verb": 77.3,
+    "n_verb": 1066,
+    "oov": 58.6,
+    "n_oov": 389
+   },
+   "- PAV (truncation fallback)": {
+    "all": 86.5,
+    "n_all": 4974,
+    "changed": 84.4,
+    "n_changed": 2602,
+    "alt": 79.4,
+    "n_alt": 63,
+    "verb": 78.3,
+    "n_verb": 1066,
+    "oov": 20.1,
+    "n_oov": 389
+   },
+   "- PAV entropy (lambda=1)": {
+    "all": 89.9,
+    "n_all": 4974,
+    "changed": 85.4,
+    "n_changed": 2602,
+    "alt": 77.8,
+    "n_alt": 63,
+    "verb": 77.0,
+    "n_verb": 1066,
+    "oov": 67.6,
+    "n_oov": 389
+   },
+   "- context (Resolve)": {
+    "all": 87.0,
+    "n_all": 4974,
+    "changed": 77.2,
+    "n_changed": 2602,
+    "alt": 82.5,
+    "n_alt": 63,
+    "verb": 71.4,
+    "n_verb": 1066,
+    "oov": 69.7,
+    "n_oov": 389
+   },
+   "- structural dispatch": {
+    "all": 90.0,
+    "n_all": 4974,
+    "changed": 84.9,
+    "n_changed": 2602,
+    "alt": 77.8,
+    "n_alt": 63,
+    "verb": 76.7,
+    "n_verb": 1066,
+    "oov": 69.7,
+    "n_oov": 389
+   },
+   "- lexicon (affix stripping only)": {
+    "all": 41.2,
+    "n_all": 4974,
+    "changed": 60.3,
+    "n_changed": 2602,
+    "alt": 17.5,
+    "n_alt": 63,
+    "verb": 41.7,
+    "n_verb": 1066,
+    "oov": 33.4,
+    "n_oov": 389
+   },
+   "_test": {
+    "best_baseline": "UzMorphAnalyser lemma+goldPOS",
+    "chi2": 62.0,
+    "p": 3.4959581405513854e-15,
+    "only_full": 497,
+    "only_baseline": 277,
+    "ci95_best_baseline": [
+     84.5,
+     86.7
+    ]
+   }
+  },
+  "UzUDT test": {
+   "Identity": {
+    "all": 45.2,
+    "n_all": 1694,
+    "changed": 0.0,
+    "n_changed": 929,
+    "alt": 0.0,
+    "n_alt": 15,
+    "verb": 7.5,
+    "n_verb": 453,
+    "oov": 62.9,
+    "n_oov": 124
+   },
+   "UzbekStemmer": {
+    "all": 58.5,
+    "n_all": 1694,
+    "changed": 52.9,
+    "n_changed": 929,
+    "alt": 0.0,
+    "n_alt": 15,
+    "verb": 52.5,
+    "n_verb": 453,
+    "oov": 37.9,
+    "n_oov": 124
+   },
+   "UzMorphAnalyser stem": {
+    "all": 79.6,
+    "n_all": 1694,
+    "changed": 81.2,
+    "n_changed": 929,
+    "alt": 0.0,
+    "n_alt": 15,
+    "verb": 79.5,
+    "n_verb": 453,
+    "oov": 44.4,
+    "n_oov": 124
+   },
+   "UzMorphAnalyser lemma": {
+    "all": 79.9,
+    "n_all": 1694,
+    "changed": 81.7,
+    "n_changed": 929,
+    "alt": 0.0,
+    "n_alt": 15,
+    "verb": 79.7,
+    "n_verb": 453,
+    "oov": 43.5,
+    "n_oov": 124
+   },
+   "UzMorphAnalyser lemma+goldPOS": {
+    "all": 81.9,
+    "n_all": 1694,
+    "changed": 75.7,
+    "n_changed": 929,
+    "alt": 0.0,
+    "n_alt": 15,
+    "verb": 80.4,
+    "n_verb": 453,
+    "oov": 56.5,
+    "n_oov": 124
+   },
+   "Bakaev-2021 (dbstemshow)": {
+    "all": 49.9,
+    "n_all": 1694,
+    "changed": 54.6,
+    "n_changed": 929,
+    "alt": 0.0,
+    "n_alt": 15,
+    "verb": 30.9,
+    "n_verb": 453,
+    "oov": 19.4,
+    "n_oov": 124
+   },
+   "GibridStemUz-S": {
+    "all": 84.2,
+    "n_all": 1694,
+    "changed": 78.1,
+    "n_changed": 929,
+    "alt": 0.0,
+    "n_alt": 15,
+    "verb": 77.3,
+    "n_verb": 453,
+    "oov": 14.5,
+    "n_oov": 124
+   },
+   "GibridStemUz": {
+    "all": 88.3,
+    "n_all": 1694,
+    "changed": 83.9,
+    "n_changed": 929,
+    "alt": 33.3,
+    "n_alt": 15,
+    "verb": 80.1,
+    "n_verb": 453,
+    "oov": 46.0,
+    "n_oov": 124,
+    "ci95": [
+     86.8,
+     89.7
+    ]
+   },
+   "- restoration": {
+    "all": 87.4,
+    "n_all": 1694,
+    "changed": 81.9,
+    "n_changed": 929,
+    "alt": 0.0,
+    "n_alt": 15,
+    "verb": 79.9,
+    "n_verb": 453,
+    "oov": 46.0,
+    "n_oov": 124
+   },
+   "- morphotactics": {
+    "all": 87.7,
+    "n_all": 1694,
+    "changed": 84.5,
+    "n_changed": 929,
+    "alt": 26.7,
+    "n_alt": 15,
+    "verb": 81.5,
+    "n_verb": 453,
+    "oov": 35.5,
+    "n_oov": 124
+   },
+   "- PAV (truncation fallback)": {
+    "all": 87.1,
+    "n_all": 1694,
+    "changed": 85.8,
+    "n_changed": 929,
+    "alt": 33.3,
+    "n_alt": 15,
+    "verb": 82.1,
+    "n_verb": 453,
+    "oov": 14.5,
+    "n_oov": 124
+   },
+   "- PAV entropy (lambda=1)": {
+    "all": 88.4,
+    "n_all": 1694,
+    "changed": 84.3,
+    "n_changed": 929,
+    "alt": 33.3,
+    "n_alt": 15,
+    "verb": 80.1,
+    "n_verb": 453,
+    "oov": 47.6,
+    "n_oov": 124
+   },
+   "- context (Resolve)": {
+    "all": 84.7,
+    "n_all": 1694,
+    "changed": 74.9,
+    "n_changed": 929,
+    "alt": 33.3,
+    "n_alt": 15,
+    "verb": 74.4,
+    "n_verb": 453,
+    "oov": 46.0,
+    "n_oov": 124
+   },
+   "- structural dispatch": {
+    "all": 88.1,
+    "n_all": 1694,
+    "changed": 83.6,
+    "n_changed": 929,
+    "alt": 33.3,
+    "n_alt": 15,
+    "verb": 79.9,
+    "n_verb": 453,
+    "oov": 45.2,
+    "n_oov": 124
+   },
+   "- lexicon (affix stripping only)": {
+    "all": 45.6,
+    "n_all": 1694,
+    "changed": 63.8,
+    "n_changed": 929,
+    "alt": 0.0,
+    "n_alt": 15,
+    "verb": 48.1,
+    "n_verb": 453,
+    "oov": 27.4,
+    "n_oov": 124
+   },
+   "_test": {
+    "best_baseline": "UzMorphAnalyser lemma+goldPOS",
+    "chi2": 37.8,
+    "p": 7.712038914611481e-10,
+    "only_full": 202,
+    "only_baseline": 95,
+    "ci95_best_baseline": [
+     79.8,
+     84.2
+    ]
+   }
+  },
+  "UzMorphSeg test": {
+   "Identity": 40.2,
+   "UzbekStemmer": 63.3,
+   "UzMorphAnalyser stem": 85.5,
+   "UzMorphAnalyser lemma": 85.5,
+   "UzMorphAnalyser lemma+goldPOS": 91.2,
+   "Bakaev-2021 (dbstemshow)": 65.5,
+   "GibridStemUz-S": 85.7,
+   "GibridStemUz": 94.0,
+   "- restoration": 94.3,
+   "- morphotactics": 93.1,
+   "- PAV (truncation fallback)": 88.1,
+   "- PAV entropy (lambda=1)": 94.0,
+   "- context (Resolve)": 91.2,
+   "- structural dispatch": 93.8,
+   "- lexicon (affix stripping only)": 50.0,
+   "_test": {
+    "n": 420,
+    "best_baseline": "UzMorphAnalyser lemma+goldPOS",
+    "chi2": 2.4,
+    "p": 0.11979493042591827,
+    "only_full": 31,
+    "only_baseline": 19,
+    "ci95_full": [
+     91.7,
+     96.2
+    ],
+    "n_inflected": 251
+   }
+  },
+  "UzDeriChains": {
+   "Identity": {
+    "keep": 100.0,
+    "root": 0.0,
+    "infl_noalt": 0.0,
+    "infl_alt": 0.0,
+    "infl_all": 0.0,
+    "n_e1": 754,
+    "n_e2": 2274,
+    "n_alt": 765
+   },
+   "UzbekStemmer": {
+    "keep": 8.5,
+    "root": 64.5,
+    "infl_noalt": 8.0,
+    "infl_alt": 0.0,
+    "infl_all": 5.3,
+    "n_e1": 754,
+    "n_e2": 2274,
+    "n_alt": 765
+   },
+   "UzMorphAnalyser stem": {
+    "keep": 71.2,
+    "root": 16.6,
+    "infl_noalt": 92.8,
+    "infl_alt": 0.0,
+    "infl_all": 61.6,
+    "n_e1": 754,
+    "n_e2": 2274,
+    "n_alt": 765
+   },
+   "UzMorphAnalyser lemma": {
+    "keep": 71.2,
+    "root": 16.6,
+    "infl_noalt": 92.8,
+    "infl_alt": 0.0,
+    "infl_all": 61.6,
+    "n_e1": 754,
+    "n_e2": 2274,
+    "n_alt": 765
+   },
+   "UzMorphAnalyser lemma+goldPOS": {
+    "keep": 79.8,
+    "root": 7.4,
+    "infl_noalt": 94.3,
+    "infl_alt": 0.0,
+    "infl_all": 62.6,
+    "n_e1": 754,
+    "n_e2": 2274,
+    "n_alt": 765
+   },
+   "Bakaev-2021 (dbstemshow)": {
+    "keep": 10.2,
+    "root": 74.5,
+    "infl_noalt": 3.6,
+    "infl_alt": 0.0,
+    "infl_all": 2.4,
+    "n_e1": 754,
+    "n_e2": 2274,
+    "n_alt": 765
+   },
+   "GibridStemUz-S | full D": {
+    "keep": 100.0,
+    "root": 0.0,
+    "infl_noalt": 99.3,
+    "infl_alt": 0.0,
+    "infl_all": 65.9,
+    "n_e1": 754,
+    "n_e2": 2274,
+    "n_alt": 765
+   },
+   "GibridStemUz | full D": {
+    "keep": 99.9,
+    "root": 0.1,
+    "infl_noalt": 99.7,
+    "infl_alt": 99.1,
+    "infl_all": 99.5,
+    "n_e1": 754,
+    "n_e2": 2274,
+    "n_alt": 765
+   },
+   "- restoration | full D": {
+    "keep": 99.9,
+    "root": 0.1,
+    "infl_noalt": 99.8,
+    "infl_alt": 0.0,
+    "infl_all": 66.2,
+    "n_e1": 754,
+    "n_e2": 2274,
+    "n_alt": 765
+   },
+   "- PAV (truncation fallback) | full D": {
+    "keep": 100.0,
+    "root": 0.0,
+    "infl_noalt": 99.8,
+    "infl_alt": 99.1,
+    "infl_all": 99.6,
+    "n_e1": 754,
+    "n_e2": 2274,
+    "n_alt": 765
+   },
+   "GibridStemUz-S | held-out D": {
+    "keep": 0.5,
+    "root": 86.3,
+    "infl_noalt": 0.0,
+    "infl_alt": 0.0,
+    "infl_all": 0.0,
+    "n_e1": 754,
+    "n_e2": 2274,
+    "n_alt": 765
+   },
+   "GibridStemUz | held-out D": {
+    "keep": 77.9,
+    "root": 15.3,
+    "infl_noalt": 18.0,
+    "infl_alt": 9.7,
+    "infl_all": 15.2,
+    "n_e1": 754,
+    "n_e2": 2274,
+    "n_alt": 765
+   },
+   "- restoration | held-out D": {
+    "keep": 78.0,
+    "root": 15.8,
+    "infl_noalt": 18.1,
+    "infl_alt": 0.0,
+    "infl_all": 12.0,
+    "n_e1": 754,
+    "n_e2": 2274,
+    "n_alt": 765
+   },
+   "- PAV (truncation fallback) | held-out D": {
+    "keep": 0.5,
+    "root": 85.7,
+    "infl_noalt": 0.0,
+    "infl_alt": 0.0,
+    "infl_all": 0.0,
+    "n_e1": 754,
+    "n_e2": 2274,
+    "n_alt": 765
+   }
+  }
+ },
+ "pav_tuning": {
+  "n_dev_oov": 28,
+  "lam": 0.75,
+  "tau": 0.05,
+  "dev_acc": 96.4
+ },
+ "oov_ud": {
+  "GibridStemUz-S": {
+   "acc": 18.7,
+   "n": 513
+  },
+  "GibridStemUz": {
+   "acc": 63.9,
+   "n": 513
+  },
+  "- PAV (truncation fallback)": {
+   "acc": 18.7,
+   "n": 513
+  },
+  "- PAV entropy (lambda=1)": {
+   "acc": 62.8,
+   "n": 513
+  },
+  "Identity": {
+   "acc": 67.4,
+   "n": 513
+  },
+  "UzbekStemmer": {
+   "acc": 51.5,
+   "n": 513
+  },
+  "UzMorphAnalyser stem": {
+   "acc": 64.5,
+   "n": 513
+  },
+  "UzMorphAnalyser lemma": {
+   "acc": 64.3,
+   "n": 513
+  },
+  "UzMorphAnalyser lemma+goldPOS": {
+   "acc": 74.3,
+   "n": 513
+  },
+  "Bakaev-2021 (dbstemshow)": {
+   "acc": 22.8,
+   "n": 513
+  }
+ },
+ "pav_sensitivity_heldout": [
+  {
+   "lam": 0.0,
+   "tau": 0.05,
+   "infl_all": 15.3,
+   "keep": 78.0
+  },
+  {
+   "lam": 0.0,
+   "tau": 0.15,
+   "infl_all": 12.6,
+   "keep": 78.0
+  },
+  {
+   "lam": 0.0,
+   "tau": 0.3,
+   "infl_all": 10.6,
+   "keep": 79.6
+  },
+  {
+   "lam": 0.5,
+   "tau": 0.05,
+   "infl_all": 15.2,
+   "keep": 78.0
+  },
+  {
+   "lam": 0.5,
+   "tau": 0.15,
+   "infl_all": 15.3,
+   "keep": 78.0
+  },
+  {
+   "lam": 0.5,
+   "tau": 0.3,
+   "infl_all": 12.4,
+   "keep": 80.1
+  },
+  {
+   "lam": 1.0,
+   "tau": 0.05,
+   "infl_all": 29.5,
+   "keep": 76.1
+  },
+  {
+   "lam": 1.0,
+   "tau": 0.15,
+   "infl_all": 29.5,
+   "keep": 78.8
+  },
+  {
+   "lam": 1.0,
+   "tau": 0.3,
+   "infl_all": 15.2,
+   "keep": 80.1
+  }
+ ],
+ "speed": {
+  "tokens": 5930,
+  "seconds": 0.13,
+  "tok_per_s": 46209,
+  "UzbekStemmer_tok_per_s": 1690,
+  "UzMorphAnalyser_tok_per_s": 3260
+ },
+ "lexicon": {
+  "entries": 82015,
+  "multiword": 771,
+  "verbs": 9629,
+  "heldout_entries": 81261
+ },
+ "weights_top": [
+  [
+   "lfreq",
+   6.7833156436380095
+  ],
+  [
+   "pos=X",
+   -6.587249016766715
+  ],
+  [
+   "first=clitic|pos=NOUN",
+   -5.888014903746637
+  ],
+  [
+   "first=converb",
+   5.764851997516042
+  ],
+  [
+   "last=converb",
+   5.764851997516042
+  ],
+  [
+   "first=converb|pos=VERB",
+   5.764851997516042
+  ],
+  [
+   "pos=VERB",
+   -5.288760091078451
+  ],
+  [
+   "first=case|pos=PRON",
+   5.101221279238253
+  ],
+  [
+   "pos=NUM",
+   4.910370523701097
+  ],
+  [
+   "first=voice|pos=VERB",
+   -4.693645208031463
+  ],
+  [
+   "first=voice",
+   -4.693645208031463
+  ],
+  [
+   "T:ADV>X",
+   -4.445663423721797
+  ],
+  [
+   "first=participle",
+   4.240529910991513
+  ],
+  [
+   "first=participle|pos=VERB",
+   4.240529910991513
+  ],
+  [
+   "last=participle",
+   4.085282550196647
+  ],
+  [
+   "T:VERB>X",
+   -4.020906644587042
+  ],
+  [
+   "T:ADP>X",
+   3.998758021113641
+  ],
+  [
+   "first=predicative",
+   -3.850962533636928
+  ],
+  [
+   "first=case|pos=ADV",
+   -3.487062719933761
+  ],
+  [
+   "first=possessive|pos=ADV",
+   3.482508797350445
+  ],
+  [
+   "pos=PRON",
+   3.466984061270958
+  ],
+  [
+   "T:NUM>X",
+   -3.335955288760091
+  ],
+  [
+   "first=attributive|pos=X",
+   3.300144897536742
+  ],
+  [
+   "first=plural",
+   3.289174084040571
+  ],
+  [
+   "T:X>ADJ",
+   -3.234734009521838
+  ]
+ ]
+}

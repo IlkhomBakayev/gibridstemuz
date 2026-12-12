@@ -1,0 +1,14 @@
+Data licences for the GibridStemUz repository
+
+1. lexicon/morphodb_lexicon.json, lexicon/lexicon_D.tsv, pav/pav_stats.json, results/*.json, figures/*.png,
+   outputs/uzmorphseg_nominal_test.tsv, outputs/uzderichains_infl.tsv
+   Copyright (c) 2021–2026 Ilkhom Bakayev.
+   Licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+   https://creativecommons.org/licenses/by/4.0/
+   The lexicon is derived from the MorphoDb database (Bakaev 2021); domain labels and comments of MorphoDb are not included.
+
+2. outputs/ud_uzbek_ut_test.tsv, outputs/uzudt_test.tsv, models/weights_uzudt.json
+   Contain word forms, lemmas and POS tags of, or are trained on, the UD Uzbek-UT and UD Uzbek-UzUDT treebanks
+   (CC BY-SA 4.0). They are distributed under the Creative Commons Attribution-ShareAlike 4.0 International
+   licence (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+   Treebank credits: Akhundjanova & Talamo (UD Uzbek-UT); Matlatipov & Aripov (UzUDT).

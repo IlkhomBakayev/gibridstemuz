@@ -1,0 +1,60 @@
+{
+ "identity_fallback": {
+  "UD-UT test": {
+   "all": 89.4,
+   "n_all": 4974,
+   "changed": 83.4,
+   "n_changed": 2602,
+   "alt": 77.8,
+   "n_alt": 63,
+   "verb": 76.9,
+   "n_verb": 1066,
+   "oov": 61.4,
+   "n_oov": 389
+  },
+  "UzUDT test": {
+   "all": 88.3,
+   "n_all": 1694,
+   "changed": 83.7,
+   "n_changed": 929,
+   "alt": 33.3,
+   "n_alt": 15,
+   "verb": 80.4,
+   "n_verb": 453,
+   "oov": 46.0,
+   "n_oov": 124
+  },
+  "UzMorphSeg test": 92.6,
+  "UzDeriChains held-out": {
+   "keep": 80.9,
+   "root": 15.3,
+   "infl_noalt": 0.0,
+   "infl_alt": 0.0,
+   "infl_all": 0.0,
+   "n_e1": 754,
+   "n_e2": 2274,
+   "n_alt": 765
+  }
+ },
+ "mcnemar_vs_uzm_noPOS": {
+  "UD-UT test": [
+   138.4,
+   5.927533502047023e-32,
+   615,
+   265
+  ],
+  "UzUDT test": [
+   62.9,
+   2.158708661314981e-15,
+   229,
+   87
+  ],
+  "UzMorphSeg test": [
+   18.6,
+   1.645869006049931e-05,
+   51,
+   15
+  ]
+ },
+ "speed_uncached_tok_per_s": 24735
+}

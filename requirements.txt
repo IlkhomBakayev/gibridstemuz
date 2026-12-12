@@ -1,0 +1,7 @@
+# The analyser (gsu/) needs only the Python standard library.
+# Needed only to re-run the evaluation scripts:
+numpy
+scipy
+scikit-learn
+UzMorphAnalyser==0.0.22
+UzbekStemmer==0.2.6

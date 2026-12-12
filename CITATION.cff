@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "GibridStemUz: Joint stemming and lemmatisation of Uzbek words with paradigm-attested validation"
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/IlkhomBakayev/gibridstemuz"
+authors:
+  - family-names: Bakayev
+    given-names: Ilkhom
+    affiliation: Bukhara State University
+keywords:
+  - Uzbek
+  - stemming
+  - lemmatization
+  - morphology
+  - NLP
